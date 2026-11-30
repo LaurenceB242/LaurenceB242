@@ -121,9 +121,9 @@
   <h3>IA utilisés</h3>
 <table>
   <tr>
-    <td><a href="https://gemini.google.com"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Google_Gemini_logo.svg" width="40" height="40" alt="gemini"></a></td>
-    <td><a href="https://claude.ai"><img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Claude_AI_logo.svg" width="40" height="40" alt="claude"></a></td>
-    <td><a href="https://copilot.microsoft.com"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Microsoft_Copilot_icon.svg" width="40" height="40" alt="copilot"></a></td>
+    <td><a href="https://gemini.google.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" width="40" height="40" alt="gemini"></a></td>
+    <td><a href="https://claude.ai"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" width="40" height="40" alt="claude"></a></td>
+    <td><a href="https://copilot.microsoft.com"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_365_Copilot_Icon.svg" width="40" height="40" alt="copilot"></a></td>
   </tr>
 </table>
 <table>
