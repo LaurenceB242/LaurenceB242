@@ -121,45 +121,12 @@
   <h3>IA utilisés</h3>
 <table>
   <tr>
-    <td align="center">
-      <a href="https://gemini.google.com/">
-        <img src="https://www.gstatic.com/lamda/images/gemini_favicon_f069e3d082fe2823db5b32a935de651b.png" width="40" height="40" alt="Gemini">
-        <br>Gemini
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://claude.ai/">
-        <img src="https://claude.ai/favicon.ico" width="40" height="40" alt="Claude">
-        <br>Claude
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://copilot.microsoft.com/">
-        <img src="https://r.bing.com/rp/hxX77c_gL6P43J-2_W7Vz7M0S1A.png" width="40" height="40" alt="Copilot">
-        <br>Copilot
-      </a>
-    </td>
+    <td><a href="https://gemini.google.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" width="40" height="40" alt="gemini"></a></td>
+    <td><a href="https://claude.ai"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" width="40" height="40" alt="claude"></a></td>
+    <td><a href="https://copilot.microsoft.com"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_365_Copilot_Icon.svg" width="40" height="40" alt="copilot"></a></td>
   </tr>
 </table>
 <table>
-  <tr>
-    <td align="center">
-      <a href="https://gemini.google.com/">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Google_Gemini_logo.svg" width="40" height="40" alt="Google Gemini">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://claude.ai/">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Claude_AI_logo.svg" width="40" height="40" alt="Claude AI">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://copilot.microsoft.com/">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Microsoft_Copilot_icon.svg" width="40" height="40" alt="Microsoft Copilot">
-      </a>
-    </td>
-  </tr>
-</table>
 <h2>Hobbie/personnel</h2>
 <h3>Passion 3D</h3>
 <table>
