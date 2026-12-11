@@ -129,8 +129,8 @@
 <h3>Hébergeur Utilisé</h3>
 <table>
   <tr>
-    <td><a href="https://www.hostinger.com/be-fr"><img src="images/hostinger.svg" width="40" height="40" alt="hostinger"></a></td>
-    <td><a href="https://www.o2switch.fr/"><img src="images/o2switch.svg" width="40" height="40" alt="o2switch"></a></td>
+    <td><a href="https://www.hostinger.com/be-fr"><img src="hostinger.png" width="40" height="40" alt="hostinger"></a></td>
+    <td><a href="https://www.o2switch.fr/"><img src="o2switch.png" width="40" height="40" alt="o2switch"></a></td>
   </tr>
 </table>
   
