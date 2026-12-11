@@ -126,7 +126,14 @@
 <td><a href="https://copilot.microsoft.com"><img src="copilot.jpg" width="40" height="40" alt="copilot"></a></td>
   </tr>
 </table>
+<h3>Hébergeur Utilisé</h3>
 <table>
+  <tr>
+    <td><a href="https://www.hostinger.com/be-fr"><img src="hostinger.svg" width="40" height="40" alt="hostinger"></a></td>
+    <td><a href="https://www.o2switch.fr/"><img src="o2switch.svg" width="40" height="40" alt="o2switch"></a></td>
+  </tr>
+</table>
+  
 <h2>Hobbie/personnel</h2>
 <h3>Passion 3D</h3>
 <table>
