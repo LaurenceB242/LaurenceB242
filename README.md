@@ -10,10 +10,10 @@
 
 
 <br>
- <h2>Site fictif AutoSolution</h2>
+ <h2>Site fictif AutoSolution - DECEMBRE 2026</h2>
 
 
-  <h2>Site fictif festival Blitz</h2>
+  <h2>Site fictif festival Blitz - JUIN 2026</h2>
 - Figma (https://www.figma.com/design/UcMp7jRTBB0M0LPMN5hBiK/Untitled?t=TZ4i6LJLmQHIOnD8-0)<br>
 - Site V1 (https://blitz.laurencebarthelemy.com/build/pages/lineUp.html)<br>
 - Site V2 (https://blitz3.laurencebarthelemy.com/build/pages/lineUp.php)<br>
