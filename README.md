@@ -9,8 +9,8 @@
 <h3 align="center">Etudiante en web developpeur, passionée par la 3D, la philo, l'économie, la musique</h3>
 
 
-- 🔭 Derniers Projet :
-  #Site fictif AutoSolution
+🔭 Derniers Projet :<br>
+ #Site fictif AutoSolution
 
 
   #Site fictif festival Blitz
