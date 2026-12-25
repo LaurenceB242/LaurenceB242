@@ -15,7 +15,7 @@
   <img src="designsite-ezgif.com-video-to-gif-converter.gif" width="50%" alt="Design du Site" />
   <img src="lesAsserts-ezgif.com-video-to-gif-converter.gif" width="38%" alt="Démonstration des Asserts" />
 </p>
-- Site(https://autosolution.laurencebarthelemydev.com/)<br>
+- Site (https://autosolution.laurencebarthelemydev.com/)<br>
 
   <h2>Site fictif festival Blitz - JUIN 2026</h2>
 - Figma (https://www.figma.com/design/UcMp7jRTBB0M0LPMN5hBiK/Untitled?t=TZ4i6LJLmQHIOnD8-0)<br>
