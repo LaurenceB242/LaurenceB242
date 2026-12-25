@@ -23,6 +23,7 @@
 - Github (https://github.com/LaurenceB242/Blitz_Examen2026)<br>
 - Site V1 (https://blitz.laurencebarthelemy.com/build/pages/lineUp.html)<br>
 - Site V2 (http//blitz3.laurencebarthelemy.com/build/pages/lineUp.php)<br>
+
 <p align="center">
   <img src="./blitz1.gif" alt="Démo Blitz V1" width="48%" />
   &nbsp;
