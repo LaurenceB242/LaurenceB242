@@ -16,7 +16,7 @@
   <img src="lesAsserts-ezgif.com-video-to-gif-converter.gif" width="38%" alt="Démonstration des Asserts" />
 </p>
 - Site (https://autosolution.laurencebarthelemydev.com/)<br>
-
+<P>Je compte vite optimisé ma nav sur mobile et tablette, ne vous en faites pas !</P>
   <h2>Site fictif festival Blitz - JUIN 2026</h2>
 - Figma (https://www.figma.com/design/UcMp7jRTBB0M0LPMN5hBiK/Untitled?t=TZ4i6LJLmQHIOnD8-0)<br>
 - Site V1 (https://blitz.laurencebarthelemy.com/build/pages/lineUp.html)<br>
