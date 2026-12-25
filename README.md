@@ -27,7 +27,7 @@
   <img src="./blitz2.gif" alt="Démo Blitz V2" width="48%" />
 </p>
 <p align="center">
-  <a href="./LBCV.pdf" target="_blank">
+  <a href="./CVLB2027.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Mon_CV-purple?style=for-the-badge&logo=adobeacrobatreader" alt="Mon CV" />
   </a>
   &nbsp;&nbsp;
