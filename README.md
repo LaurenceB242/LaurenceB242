@@ -22,7 +22,7 @@
 - Figma (https://www.figma.com/design/UcMp7jRTBB0M0LPMN5hBiK/Untitled?t=TZ4i6LJLmQs:HIOnD8-0)<br>
 - Github (https://github.com/LaurenceB242/Blitz_Examen2026)<br>
 - Site V1 (https://blitz.laurencebarthelemy.com/build/pages/lineUp.html)<br>
-- Site V2 (http//blitz3.laurencebarthelemy.com/build/pages/lineUp.php)<br>
+- Site V2 (https://blitz3.laurencebarthelemy.com/build/pages/lineUp.php)<br>
 
 <p align="center">
   <img src="./blitz1.gif" alt="Démo Blitz V1" width="48%" />
