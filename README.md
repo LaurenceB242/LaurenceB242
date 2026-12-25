@@ -9,11 +9,12 @@
 <h3 align="center">Etudiante en web developpeur, passionée par la 3D, la philo, l'économie, la musique</h3>
 
 
-🔭 Derniers Projet :<br>
+<br>
  <h2>Site fictif AutoSolution</h2>
 
 
   <h2>Site fictif festival Blitz</h2>
+- mes versions :
 - Figma (https://www.figma.com/design/UcMp7jRTBB0M0LPMN5hBiK/Untitled?t=TZ4i6LJLmQHIOnD8-0)
 - Site V1 (https://blitz.laurencebarthelemy.com/build/pages/lineUp.html)
 - Site V2 (https://blitz3.laurencebarthelemy.com/build/pages/lineUp.php)
